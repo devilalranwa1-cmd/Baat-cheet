@@ -1,0 +1,6 @@
+{
+  "name": "BaatCheet",
+  "description": "Social chat, voice calling, and video calling app with a coin wallet and recharge packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

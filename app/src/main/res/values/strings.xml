@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">BaatCheet</string>
+    <string name="tagline">Live chat, voice &amp; video lounge</string>
+
+    <!-- Navigation -->
+    <string name="nav_discover">Discover</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_wallet">Coins</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common -->
+    <string name="coins_label">Coins</string>
+    <string name="recharge_cta">Recharge</string>
+    <string name="demo_mode_notice">Local Demo Mode — data is saved on this device</string>
+    <string name="demo_billing_note">Simulated recharge for testing. Connect Google Play Billing or a payment backend for real-money purchases.</string>
+    <string name="demo_call_note">Demo preview call — live audio/video requires a calling backend (e.g. WebRTC/Agora).</string>
+    <string name="low_coins_title">Low Coin Balance</string>
+    <string name="low_coins_message">Please recharge your coin wallet to continue chatting or calling.</string>
+    <string name="go_to_wallet">Recharge Coins</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="online">Online</string>
+    <string name="busy">In Call</string>
+    <string name="offline">Offline</string>
+    <string name="verified">Verified</string>
+    <string name="per_min">/min</string>
+    <string name="per_msg">/msg</string>
+
+    <!-- Actions -->
+    <string name="action_chat">Chat</string>
+    <string name="action_voice_call">Voice Call</string>
+    <string name="action_video_call">Video Call</string>
+    <string name="action_send_gift">Send Gift</string>
+    <string name="action_end_call">End Call</string>
+    <string name="action_block_host">Block Host</string>
+    <string name="action_unblock">Unblock</string>
+    <string name="action_report_host">Report Host</string>
+    <string name="action_claim_bonus">Claim +25 Coins</string>
+    <string name="bonus_claimed_today">Bonus Claimed</string>
+
+    <!-- Empty states -->
+    <string name="empty_chats_title">No chats yet</string>
+    <string name="empty_chats_subtitle">Say namaste to a friendly host from Discover to start your first conversation.</string>
+    <string name="empty_calls_title">No calls yet</string>
+    <string name="empty_calls_subtitle">Try a voice or video call with an online host to see your call log and coin usage here.</string>
+    <string name="empty_tx_title">No transactions yet</string>
+    <string name="empty_tx_subtitle">Recharges, messages, gifts, and calls will appear here.</string>
+
+    <!-- Safety -->
+    <string name="safety_title">Safety &amp; Community Rules</string>
+    <string name="safety_body">Keep every conversation polite and respectful. Harassment, explicit requests, spam, or sharing personal financial details is strictly prohibited. Use Block or Report on any profile anytime.</string>
+    <string name="report_submitted">Report saved locally. Thank you for keeping BaatCheet respectful.</string>
+</resources>

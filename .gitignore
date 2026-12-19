@@ -1,0 +1,41 @@
+# IDE & Android Studio
+*.iml
+.idea/
+.gradle/
+.kotlin/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/build
+/app/build
+/captures
+.build-outputs/
+*.apk
+*.aab
+*.dex
+
+# Native / C++
+.externalNativeBuild
+.cxx
+
+# Local config & secrets (never commit these!)
+/local.properties
+local.properties
+.env
+.env.local
+google-services.json
+app/google-services.json
+
+# Signing keys & keystores (never commit these!)
+*.jks
+*.keystore
+*.keystore.base64
+debug.keystore
+debug.keystore.base64
+my-upload-key.jks
+
+# Logs & previews
+*-debug.log
+*.log
+.android-preview/
