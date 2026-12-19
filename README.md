@@ -75,6 +75,31 @@ app/src/main/
    ./gradlew :app:assembleDebug
    ```
 
+## Publish Commands (APK & Google Play AAB)
+
+Run these commands directly from the project root:
+
+```bash
+# 1. Generate your upload keystore once (keep it secret & do NOT commit to Git)
+keytool -genkeypair -v \
+  -keystore my-upload-key.jks \
+  -keyalg RSA -keysize 2048 -validity 10000 \
+  -alias upload
+
+# 2. Set your signing passwords
+export KEYSTORE_PATH="$(pwd)/my-upload-key.jks"
+export STORE_PASSWORD="YOUR_STORE_PASSWORD"
+export KEY_PASSWORD="YOUR_KEY_PASSWORD"
+
+# 3. Build signed Release AAB for Google Play Console
+./gradlew :app:bundleRelease
+# Output: app/build/outputs/bundle/release/app-release.aab
+
+# Optional: Build signed Release APK for direct install
+./gradlew :app:assembleRelease
+# Output: app/build/outputs/apk/release/app-release.apk
+```
+
 ## Permissions
 
 Only the minimum permissions needed for calling features are declared:
